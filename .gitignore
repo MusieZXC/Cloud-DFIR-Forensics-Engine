@@ -1,0 +1,24 @@
+# Forensic Evidence & RAM Captures
+*.lime
+*.raw
+*.dmp
+*.mem
+*.vmem
+*.plaso
+*.dd
+*.qcow2
+
+# Downloaded Binaries & Temp Artifacts
+agent/avml
+/tmp/
+volatility3_report.json
+
+# Environment & Credentials
+.env
+*.pem
+
+# Python & Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
