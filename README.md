@@ -1,28 +1,28 @@
-\# Multi-Cloud DFIR \& Memory Forensics Automation Engine
+# Multi-Cloud DFIR & Memory Forensics Automation Engine
 
 
 
-!\[AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazon-aws\&logoColor=white)
 
-!\[Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)
 
-!\[Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 
-!\[Volatility](https://img.shields.io/badge/Volatility\_3-Memory\_Forensics-0A66C2?style=for-the-badge)
+![Volatility](https://img.shields.io/badge/Volatility\_3-Memory\_Forensics-0A66C2?style=for-the-badge)
 
-!\[CI/CD](https://img.shields.io/badge/GitHub\_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
-
-
-
-An automated, cloud-native \*\*Digital Forensics and Incident Response (DFIR)\*\* engine designed to triage compromised cloud instances, capture volatile RAM using \*\*AVML\*\*, analyze memory images with \*\*Volatility 3\*\*, and generate super-timelines with \*\*Plaso\*\* and \*\*Timesketch\*\*.
+![CI/CD](https://img.shields.io/badge/GitHub\_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
 
 
 
-\---
+An automated, cloud-native **Digital Forensics and Incident Response (DFIR)** engine designed to triage compromised cloud instances, capture volatile RAM using **AVML**, analyze memory images with **Volatility 3**, and generate super-timelines with **Plaso** and **Timesketch**.
 
 
 
-\## 🏛️ System Architecture
+---
+
+
+
+## 🏛️ System Architecture
 
 
 
